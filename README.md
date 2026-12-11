@@ -12,7 +12,7 @@ O projeto foi desenvolvido como atividade acadêmica da disciplina de Banco de D
 - Gradle
 - MongoDB 7
 - Apache Cassandra 4.1
-- Docker e Docker Compose
+- Docker
 
 ## 3. Bancos de dados
 
@@ -22,7 +22,7 @@ A aplicação utiliza dois bancos de dados:
 - Jogadores
 - Jogos
 - Partidas
-- 
+  
 **Apache Cassandra**
 - Registros de pontuação
 - Solicitações de cancelamento
