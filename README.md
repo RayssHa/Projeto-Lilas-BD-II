@@ -27,6 +27,7 @@ A aplicação utiliza dois bancos de dados:
 - Registros de pontuação
 - Solicitações de cancelamento
 
+
 ## 4. Funcionalidades
 
 - Cadastro de jogadores.
