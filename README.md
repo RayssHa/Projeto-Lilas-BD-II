@@ -38,14 +38,7 @@ A aplicação utiliza dois bancos de dados:
 - Solicitação de cancelamento de pontuação.
 - Aprovação ou rejeição de solicitações de cancelamento.
 
-## 6. Como executar o projeto
 
-### Pré-requisitos
-
-- Java 17 instalado.
-- Docker Desktop instalado.
-- Git instalado.
-
-## 7. Encerramento
+## 6. Encerramento
 
 O Projeto Lilás foi desenvolvido com o objetivo de aplicar conceitos de programação Java, organização em camadas e persistência poliglota utilizando bancos de dados NoSQL.
