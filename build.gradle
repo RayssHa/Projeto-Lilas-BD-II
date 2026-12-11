@@ -1,0 +1,35 @@
+plugins {
+    id 'java'
+    id 'application'
+}
+
+group = 'br.edu.ifpb'
+version = '1.0-SNAPSHOT'
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    // Conexão com MongoDB
+    implementation 'org.mongodb:mongodb-driver-sync:5.2.1'
+
+    // Conexão com Cassandra
+    implementation 'com.datastax.oss:java-driver-core:4.17.0'
+
+    // Testes
+    testImplementation 'org.junit.jupiter:junit-jupiter:5.11.4'
+}
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(17)
+    }
+}
+
+application {
+    mainClass = 'br.edu.ifpb.Main'
+}
+test {
+    useJUnitPlatform()
+}
