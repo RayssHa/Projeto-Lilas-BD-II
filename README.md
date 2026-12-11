@@ -17,10 +17,12 @@ O projeto foi desenvolvido como atividade acadêmica da disciplina de Banco de D
 ## 3. Bancos de dados
 
 A aplicação utiliza dois bancos de dados:
+
 **MongoDB**
 - Jogadores
 - Jogos
 - Partidas
+- 
 **Apache Cassandra**
 - Registros de pontuação
 - Solicitações de cancelamento
