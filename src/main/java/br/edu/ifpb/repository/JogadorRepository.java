@@ -72,7 +72,7 @@ public class JogadorRepository {
     }
 
     private Jogador criarJogadorComId(Document documento, Jogador jogador) {
-        // O ID será atribuído pelo método de conversão
+        // O ID será atribuído pelo metodo de conversão
         jogador.setId(documento.getString("_id"));
         return jogador;
     }
